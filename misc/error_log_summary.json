@@ -1,0 +1,3453 @@
+{
+  "2025-04-22": [
+    {
+      "source_name": "RT",
+      "source_url": "https://arabic.rt.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "JPost",
+      "source_url": "https://www.jpost.com",
+      "number_of_errors": 48,
+      "error_messages": [
+        "scrape_content",
+        "scrape_timestamp",
+        "scrape_author",
+        "scrape_title",
+        "scrape_images"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 77,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_timestamp",
+        "scrape_description",
+        "scrape_thumbnail",
+        "scrape_title",
+        "scrape_media",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "Euronews",
+      "source_url": "https://www.euronews.com/",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 10,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_keywords",
+        "scrape_author",
+        "scrape_title",
+        "scrape_images"
+      ]
+    },
+    {
+      "source_name": "Aljazeera Arabic",
+      "source_url": "https://www.aljazeera.net/",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_content",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Youm 7",
+      "source_url": "https://www.youm7.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "CNN Business Arabic",
+      "source_url": "https://cnnbusinessarabic.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_keywords"
+      ]
+    },
+    {
+      "source_name": "Khaleej Times",
+      "source_url": "www.khaleejtimes.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    }
+  ],
+  "2025-04-23": [
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 62,
+      "error_messages": [
+        "scrape_author",
+        "scrape_title",
+        "scrape_thumbnail",
+        "scrape_images",
+        "scrape_description",
+        "scrape_media",
+        "scrape_transcript",
+        "scrape_duration",
+        "scrape_timestamp",
+        "scrape_keywords"
+      ]
+    },
+    {
+      "source_name": "Military",
+      "source_url": "https://www.military.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "Youm 7",
+      "source_url": "https://www.youm7.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_keywords"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "JPost",
+      "source_url": "https://www.jpost.com",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_content",
+        "scrape_author",
+        "scrape_title",
+        "scrape_images",
+        "scrape_timestamp"
+      ]
+    }
+  ],
+  "2025-04-24": [
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title",
+        "scrape_keywords",
+        "scrape_images",
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 103,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_timestamp",
+        "scrape_title",
+        "scrape_transcript",
+        "scrape_images",
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "JPost",
+      "source_url": "https://www.jpost.com",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_content",
+        "scrape_title",
+        "scrape_images",
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "Aljazeera English",
+      "source_url": "https://www.aljazeera.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_author"
+      ]
+    }
+  ],
+  "2025-04-27": [
+    {
+      "source_name": "AlmasryAlyoum",
+      "source_url": "https://www.almasryalyoum.com/",
+      "number_of_errors": 16,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 44,
+      "error_messages": [
+        "scrape_author",
+        "scrape_title",
+        "scrape_images",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 11,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فِكر تاني",
+      "source_url": "https://www.youtube.com/@fekrtany",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "WION",
+      "source_url": "https://www.youtube.com/@WION",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Forbes Breaking News",
+      "source_url": "https://www.youtube.com/@ForbesBreakingNews",
+      "number_of_errors": 21,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CBS News",
+      "source_url": "https://www.youtube.com/@CBSNews",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Guardian News",
+      "source_url": "https://www.youtube.com/@guardiannews",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Geopolitics & Empire",
+      "source_url": "https://www.youtube.com/@GeopoliticsEmpire",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    }
+  ],
+  "2025-04-28": [
+    {
+      "source_name": "France 24",
+      "source_url": "https://www.france24.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "AlmasryAlyoum",
+      "source_url": "https://www.almasryalyoum.com/",
+      "number_of_errors": 11,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "alrakoba",
+      "source_url": "https://www.alrakoba.net",
+      "number_of_errors": 10,
+      "error_messages": [
+        "scrape_title",
+        "scrape_images",
+        "scrape_timestamp",
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    }
+  ],
+  "2025-04-29": [
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_keywords",
+        "scrape_transcript",
+        "scrape_title",
+        "scrape_images",
+        "scrape_timestamp",
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "AlmasryAlyoum",
+      "source_url": "https://www.almasryalyoum.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "France 24",
+      "source_url": "https://www.france24.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    }
+  ],
+  "2025-04-30": [
+    {
+      "source_name": "France 24",
+      "source_url": "https://www.france24.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "AlmasryAlyoum",
+      "source_url": "https://www.almasryalyoum.com/",
+      "number_of_errors": 11,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 31,
+      "error_messages": [
+        "scrape_author",
+        "scrape_keywords",
+        "scrape_images",
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "RT",
+      "source_url": "https://arabic.rt.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / State of the Union",
+      "source_url": "https://edition.cnn.com/audio/podcasts/state-of-the-union-with-jake-tapper",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 43,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Gulf Business",
+      "source_url": "https://gulfbusiness.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "N/A",
+      "source_url": "N/A",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_url"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 30,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Sky News Urgent",
+      "source_url": "https://www.skynewsarabia.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "بودكاست كاف اجتماعي",
+      "source_url": "https://www.youtube.com/playlist?list=PLtPaO9GNCaCkR8FDYmc9CQb6I58Z2T1U3",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Hill",
+      "source_url": "https://www.youtube.com/c/TheHill",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "David Pakman Show",
+      "source_url": "https://www.youtube.com/@thedavidpakmanshow",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "Geopolitics & Empire",
+      "source_url": "https://www.youtube.com/@GeopoliticsEmpire",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "ABC News",
+      "source_url": "https://www.youtube.com/@ABCNews",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Fox News",
+      "source_url": "https://www.youtube.com/@FoxNews",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "DW News",
+      "source_url": "https://www.youtube.com/@dwnews",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Forbes Breaking News",
+      "source_url": "https://www.youtube.com/@ForbesBreakingNews",
+      "number_of_errors": 30,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NewsNation",
+      "source_url": "https://www.youtube.com/@NewsNation",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CBS News",
+      "source_url": "https://www.youtube.com/@CBSNews",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Young Turks",
+      "source_url": "https://www.youtube.com/c/TheYoungTurks",
+      "number_of_errors": 12,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "Guardian News",
+      "source_url": "https://www.youtube.com/@guardiannews",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "WION",
+      "source_url": "https://www.youtube.com/@WION",
+      "number_of_errors": 26,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_author",
+        "scrape_description",
+        "scrape_keywords",
+        "scrape_media",
+        "scrape_title",
+        "scrape_timestamp",
+        "scrape_thumbnail",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Mark Hyman, MD",
+      "source_url": "https://www.youtube.com/@drmarkhyman",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "The Rest Is Politics US",
+      "source_url": "https://www.youtube.com/@RestPoliticsUS",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    }
+  ],
+  "2025-05-04": [
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    }
+  ],
+  "2025-05-05": [
+    {
+      "source_name": "Washington Institute",
+      "source_url": "https://www.washingtoninstitute.org/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "JPost",
+      "source_url": "https://www.jpost.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "France 24",
+      "source_url": "https://www.france24.com",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_author"
+      ]
+    },
+    {
+      "source_name": "AlmasryAlyoum",
+      "source_url": "https://www.almasryalyoum.com/",
+      "number_of_errors": 82,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "The Guardian",
+      "source_url": "https://www.theguardian.com/international",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_images"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 47,
+      "error_messages": [
+        "scrape_media",
+        "scrape_author",
+        "scrape_images",
+        "scrape_timestamp",
+        "scrape_transcript",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 21,
+      "error_messages": [
+        "scrape_author",
+        "scrape_images",
+        "scrape_keywords",
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 254,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "قناة الحرة - Alhurra",
+      "source_url": "https://www.youtube.com/c/AlHurra",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 87,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 412,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Bigger pockets",
+      "source_url": "https://www.biggerpockets.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 166,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Mayadeen Channel - قناة الميادين",
+      "source_url": "https://www.youtube.com/@almayadeentv",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "BIRKHOFF",
+      "source_url": "https://www.youtube.com/@BIRKHOFF03",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 15,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "المخبر الاقتصادي - Mokhbir Eqtisadi",
+      "source_url": "https://www.youtube.com/c/MokhbirEqtisadi",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Alfayda - الفايدة",
+      "source_url": "https://www.youtube.com/@alfayda-3463",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أرقام - Argaam",
+      "source_url": "https://www.youtube.com/@argaam",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Financial Freedom",
+      "source_url": "https://www.youtube.com/@abindawood88",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Museum of The Future متحف المستقبل",
+      "source_url": "https://www.youtube.com/@museumofthefuture",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Ali Shahin",
+      "source_url": "https://www.youtube.com/@AliShahin",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Future Technology",
+      "source_url": "https://www.youtube.com/@listfuturetech",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya TV",
+      "source_url": "https://www.youtube.com/royatv",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW Documentary وثائقية دي دبليو",
+      "source_url": "https://www.youtube.com/dwdocarabia",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Documentary الشرق الوثائقية",
+      "source_url": "https://www.youtube.com/@AsharqDoc",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Mohammed Alnhet",
+      "source_url": "https://www.youtube.com/alnhet",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "العربية صحة",
+      "source_url": "https://www.youtube.com/@AlArabiyaSeha",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Deshbhakt",
+      "source_url": "https://www.youtube.com/@thedeshbhakt",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Hill",
+      "source_url": "https://www.youtube.com/c/TheHill",
+      "number_of_errors": 39,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Breaking Points",
+      "source_url": "https://www.youtube.com/c/breakingpoints",
+      "number_of_errors": 16,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Secular Talk",
+      "source_url": "https://www.youtube.com/c/SecularTalk",
+      "number_of_errors": 20,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "David Pakman Show",
+      "source_url": "https://www.youtube.com/@thedavidpakmanshow",
+      "number_of_errors": 32,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rubin Report",
+      "source_url": "https://www.youtube.com/@RubinReport",
+      "number_of_errors": 19,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Geopolitics & Empire",
+      "source_url": "https://www.youtube.com/@GeopoliticsEmpire",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "RealLifeLore",
+      "source_url": "https://www.youtube.com/@RealLifeLore",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Sky News",
+      "source_url": "https://www.youtube.com/@SkyNews",
+      "number_of_errors": 91,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NBC News",
+      "source_url": "https://www.youtube.com/@NBCNews",
+      "number_of_errors": 107,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "ABC News",
+      "source_url": "https://www.youtube.com/@ABCNews",
+      "number_of_errors": 129,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "LiveNOW from FOX",
+      "source_url": "https://www.youtube.com/@livenowfox",
+      "number_of_errors": 72,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Fox News",
+      "source_url": "https://www.youtube.com/@FoxNews",
+      "number_of_errors": 147,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Jazeera English",
+      "source_url": "https://www.youtube.com/@aljazeeraenglish",
+      "number_of_errors": 100,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW News",
+      "source_url": "https://www.youtube.com/@dwnews",
+      "number_of_errors": 55,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNBC",
+      "source_url": "https://www.youtube.com/@CNBC",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Forbes Breaking News",
+      "source_url": "https://www.youtube.com/@ForbesBreakingNews",
+      "number_of_errors": 521,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NewsNation",
+      "source_url": "https://www.youtube.com/@NewsNation",
+      "number_of_errors": 165,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CBS News",
+      "source_url": "https://www.youtube.com/@CBSNews",
+      "number_of_errors": 155,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Young Turks",
+      "source_url": "https://www.youtube.com/c/TheYoungTurks",
+      "number_of_errors": 51,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Ben Shapiro",
+      "source_url": "https://www.youtube.com/c/BenShapiro",
+      "number_of_errors": 12,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Guardian News",
+      "source_url": "https://www.youtube.com/@guardiannews",
+      "number_of_errors": 17,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "WION",
+      "source_url": "https://www.youtube.com/@WION",
+      "number_of_errors": 585,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Aleqtisadiah",
+      "source_url": "https://www.aleqt.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "The Cyber Mentor",
+      "source_url": "https://www.youtube.com/@TCMSecurityAcademy",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Tom Nash",
+      "source_url": "https://www.youtube.com/c/TomNashTV",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dividend Bull",
+      "source_url": "https://www.youtube.com/c/DividendBull",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Ryan Pineda",
+      "source_url": "https://www.youtube.com/c/RyanPineda",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Marques Brownlee",
+      "source_url": "https://www.youtube.com/@mkbhd",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Linus Tech Tips",
+      "source_url": "https://www.youtube.com/@LinusTechTips",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Soft White Underbelly",
+      "source_url": "https://www.youtube.com/@SoftWhiteUnderbelly",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Fitness Marshall",
+      "source_url": "https://www.youtube.com/@TheFitnessMarshall",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Doctor Mike",
+      "source_url": "https://www.youtube.com/@DoctorMike",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dr. Eric Berg DC",
+      "source_url": "https://www.youtube.com/@Drberg",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dr David Jockers",
+      "source_url": "https://www.youtube.com/@DrDavidJockers",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dr. Josh Axe",
+      "source_url": "https://www.youtube.com/@drjoshaxe",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dave Asprey",
+      "source_url": "https://www.youtube.com/@DaveAspreyBPR",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Healthy Living",
+      "source_url": "https://www.youtube.com/c/HealthyLiving",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Pod Save America",
+      "source_url": "https://www.youtube.com/@podsaveamerica",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rest Is Politics",
+      "source_url": "https://www.youtube.com/@restispolitics",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rest Is Politics US",
+      "source_url": "https://www.youtube.com/@RestPoliticsUS",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / State of the Union",
+      "source_url": "https://edition.cnn.com/audio/podcasts/state-of-the-union-with-jake-tapper",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 9,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "دنيا الغذاء",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q397iUZFWqqHFxbyekIQY0U8",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سوريا بودكاست",
+      "source_url": "https://www.youtube.com/playlist?list=PL9V-1Tbaf0n-Y1u-i-RpBWznQUl8G-m4V",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "شهادة بودكاست",
+      "source_url": "https://www.youtube.com/playlist?list=PLZdWRMwM9lLlOXF7SWox4A4bmEioR3FxC",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Gulf Business",
+      "source_url": "https://gulfbusiness.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_keywords"
+      ]
+    }
+  ],
+  "2025-05-06": [
+    {
+      "source_name": "Al Jazeera English",
+      "source_url": "https://www.youtube.com/@aljazeeraenglish",
+      "number_of_errors": 16,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW News",
+      "source_url": "https://www.youtube.com/@dwnews",
+      "number_of_errors": 10,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Forbes Breaking News",
+      "source_url": "https://www.youtube.com/@ForbesBreakingNews",
+      "number_of_errors": 118,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_keywords",
+        "scrape_author",
+        "scrape_description",
+        "scrape_duration",
+        "scrape_transcript",
+        "scrape_thumbnail",
+        "scrape_media",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "NewsNation",
+      "source_url": "https://www.youtube.com/@NewsNation",
+      "number_of_errors": 34,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Guardian News",
+      "source_url": "https://www.youtube.com/@guardiannews",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "WION",
+      "source_url": "https://www.youtube.com/@WION",
+      "number_of_errors": 140,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 10,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_keywords",
+        "scrape_author",
+        "scrape_images",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Washington Institute",
+      "source_url": "https://www.washingtoninstitute.org/",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Defense Arab",
+      "source_url": "https://defense-arab.com/news/",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_images",
+        "scrape_content",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 46,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 16,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 88,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 40,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 12,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أرقام - Argaam",
+      "source_url": "https://www.youtube.com/@argaam",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW Documentary وثائقية دي دبليو",
+      "source_url": "https://www.youtube.com/dwdocarabia",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Hill",
+      "source_url": "https://www.youtube.com/c/TheHill",
+      "number_of_errors": 13,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Breaking Points",
+      "source_url": "https://www.youtube.com/c/breakingpoints",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Secular Talk",
+      "source_url": "https://www.youtube.com/c/SecularTalk",
+      "number_of_errors": 9,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "David Pakman Show",
+      "source_url": "https://www.youtube.com/@thedavidpakmanshow",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Geopolitics & Empire",
+      "source_url": "https://www.youtube.com/@GeopoliticsEmpire",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Sky News",
+      "source_url": "https://www.youtube.com/@SkyNews",
+      "number_of_errors": 16,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NBC News",
+      "source_url": "https://www.youtube.com/@NBCNews",
+      "number_of_errors": 30,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "ABC News",
+      "source_url": "https://www.youtube.com/@ABCNews",
+      "number_of_errors": 27,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "LiveNOW from FOX",
+      "source_url": "https://www.youtube.com/@livenowfox",
+      "number_of_errors": 16,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Fox News",
+      "source_url": "https://www.youtube.com/@FoxNews",
+      "number_of_errors": 23,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNBC",
+      "source_url": "https://www.youtube.com/@CNBC",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CBS News",
+      "source_url": "https://www.youtube.com/@CBSNews",
+      "number_of_errors": 42,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Ben Shapiro",
+      "source_url": "https://www.youtube.com/c/BenShapiro",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Tom Nash",
+      "source_url": "https://www.youtube.com/c/TomNashTV",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Soft White Underbelly",
+      "source_url": "https://www.youtube.com/@SoftWhiteUnderbelly",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_transcript",
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Dr David Jockers",
+      "source_url": "https://www.youtube.com/@DrDavidJockers",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DavidPerlmutterMD",
+      "source_url": "https://www.youtube.com/@DavidPerlmutterMD",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dr. Josh Axe",
+      "source_url": "https://www.youtube.com/@drjoshaxe",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Leading",
+      "source_url": "https://www.youtube.com/@LeadingTRIP",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Documentary الشرق الوثائقية",
+      "source_url": "https://www.youtube.com/@AsharqDoc",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Trendz Podcast | تريندز بودكاست",
+      "source_url": "https://www.youtube.com/@trendzpodcast",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rubin Report",
+      "source_url": "https://www.youtube.com/@RubinReport",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Young Turks",
+      "source_url": "https://www.youtube.com/c/TheYoungTurks",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Andrei Jikh",
+      "source_url": "https://www.youtube.com/c/AndreiJikh",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Linus Tech Tips",
+      "source_url": "https://www.youtube.com/@LinusTechTips",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Pod Save America",
+      "source_url": "https://www.youtube.com/@podsaveamerica",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    }
+  ],
+  "2025-05-07": [
+    {
+      "source_name": "Forbes Breaking News",
+      "source_url": "https://www.youtube.com/@ForbesBreakingNews",
+      "number_of_errors": 215,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NewsNation",
+      "source_url": "https://www.youtube.com/@NewsNation",
+      "number_of_errors": 43,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CBS News",
+      "source_url": "https://www.youtube.com/@CBSNews",
+      "number_of_errors": 56,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Young Turks",
+      "source_url": "https://www.youtube.com/c/TheYoungTurks",
+      "number_of_errors": 13,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "WION",
+      "source_url": "https://www.youtube.com/@WION",
+      "number_of_errors": 163,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Chasing Life",
+      "source_url": "https://edition.cnn.com/audio/podcasts/chasing-life",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Political Briefing",
+      "source_url": "https://edition.cnn.com/audio/podcasts/political-briefing",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Albayan",
+      "source_url": "https://www.albayan.ae",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 55,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 22,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 73,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 41,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 14,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Deshbhakt",
+      "source_url": "https://www.youtube.com/@thedeshbhakt",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Sky News",
+      "source_url": "https://www.youtube.com/@SkyNews",
+      "number_of_errors": 27,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NBC News",
+      "source_url": "https://www.youtube.com/@NBCNews",
+      "number_of_errors": 29,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "ABC News",
+      "source_url": "https://www.youtube.com/@ABCNews",
+      "number_of_errors": 34,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "LiveNOW from FOX",
+      "source_url": "https://www.youtube.com/@livenowfox",
+      "number_of_errors": 14,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Fox News",
+      "source_url": "https://www.youtube.com/@FoxNews",
+      "number_of_errors": 32,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Jazeera English",
+      "source_url": "https://www.youtube.com/@aljazeeraenglish",
+      "number_of_errors": 24,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW News",
+      "source_url": "https://www.youtube.com/@dwnews",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Ben Shapiro",
+      "source_url": "https://www.youtube.com/c/BenShapiro",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Guardian News",
+      "source_url": "https://www.youtube.com/@guardiannews",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Soft White Underbelly",
+      "source_url": "https://www.youtube.com/@SoftWhiteUnderbelly",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dr David Jockers",
+      "source_url": "https://www.youtube.com/@DrDavidJockers",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dave Asprey",
+      "source_url": "https://www.youtube.com/@DaveAspreyBPR",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Healthy Living",
+      "source_url": "https://www.youtube.com/c/HealthyLiving",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Khaleej Times",
+      "source_url": "www.khaleejtimes.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "BIRKHOFF",
+      "source_url": "https://www.youtube.com/@BIRKHOFF03",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW Documentary وثائقية دي دبليو",
+      "source_url": "https://www.youtube.com/dwdocarabia",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Mohammed Alnhet",
+      "source_url": "https://www.youtube.com/alnhet",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Hill",
+      "source_url": "https://www.youtube.com/c/TheHill",
+      "number_of_errors": 15,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Breaking Points",
+      "source_url": "https://www.youtube.com/c/breakingpoints",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Secular Talk",
+      "source_url": "https://www.youtube.com/c/SecularTalk",
+      "number_of_errors": 9,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "David Pakman Show",
+      "source_url": "https://www.youtube.com/@thedavidpakmanshow",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rubin Report",
+      "source_url": "https://www.youtube.com/@RubinReport",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNBC",
+      "source_url": "https://www.youtube.com/@CNBC",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "John Hammond",
+      "source_url": "https://www.youtube.com/@_JohnHammond",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Tom Nash",
+      "source_url": "https://www.youtube.com/c/TomNashTV",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Computerphile",
+      "source_url": "https://www.youtube.com/@Computerphile",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Yoga With Adriene",
+      "source_url": "https://www.youtube.com/yogawithadriene",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Mark Hyman, MD",
+      "source_url": "https://www.youtube.com/@drmarkhyman",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Pod Save America",
+      "source_url": "https://www.youtube.com/@podsaveamerica",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Documentary الشرق الوثائقية",
+      "source_url": "https://www.youtube.com/@AsharqDoc",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Dividend Bull",
+      "source_url": "https://www.youtube.com/c/DividendBull",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Doctor Mike",
+      "source_url": "https://www.youtube.com/@DoctorMike",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Jack Rhysider",
+      "source_url": "https://www.youtube.com/@JackRhysider",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "دنيا الصحة",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q381bdVXQnGWEmgorHq67SWX",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    }
+  ],
+  "2025-05-08": [
+    {
+      "source_name": "WION",
+      "source_url": "https://www.youtube.com/@WION",
+      "number_of_errors": 168,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Pod Save America",
+      "source_url": "https://www.youtube.com/@podsaveamerica",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Albayan",
+      "source_url": "https://www.albayan.ae",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 56,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 19,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 79,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 40,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Sky News",
+      "source_url": "https://www.youtube.com/@SkyNews",
+      "number_of_errors": 23,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "ABC News",
+      "source_url": "https://www.youtube.com/@ABCNews",
+      "number_of_errors": 35,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "LiveNOW from FOX",
+      "source_url": "https://www.youtube.com/@livenowfox",
+      "number_of_errors": 13,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Fox News",
+      "source_url": "https://www.youtube.com/@FoxNews",
+      "number_of_errors": 31,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Jazeera English",
+      "source_url": "https://www.youtube.com/@aljazeeraenglish",
+      "number_of_errors": 18,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW News",
+      "source_url": "https://www.youtube.com/@dwnews",
+      "number_of_errors": 14,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Forbes Breaking News",
+      "source_url": "https://www.youtube.com/@ForbesBreakingNews",
+      "number_of_errors": 172,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NewsNation",
+      "source_url": "https://www.youtube.com/@NewsNation",
+      "number_of_errors": 52,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Ben Shapiro",
+      "source_url": "https://www.youtube.com/c/BenShapiro",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Guardian News",
+      "source_url": "https://www.youtube.com/@guardiannews",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Soft White Underbelly",
+      "source_url": "https://www.youtube.com/@SoftWhiteUnderbelly",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rest Is Politics",
+      "source_url": "https://www.youtube.com/@restispolitics",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Daily Kos",
+      "source_url": "www.dailykos.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "alrakoba",
+      "source_url": "https://www.alrakoba.net",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya TV",
+      "source_url": "https://www.youtube.com/royatv",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "DW Documentary وثائقية دي دبليو",
+      "source_url": "https://www.youtube.com/dwdocarabia",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Hill",
+      "source_url": "https://www.youtube.com/c/TheHill",
+      "number_of_errors": 20,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Breaking Points",
+      "source_url": "https://www.youtube.com/c/breakingpoints",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rubin Report",
+      "source_url": "https://www.youtube.com/@RubinReport",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "NBC News",
+      "source_url": "https://www.youtube.com/@NBCNews",
+      "number_of_errors": 36,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNBC",
+      "source_url": "https://www.youtube.com/@CNBC",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CBS News",
+      "source_url": "https://www.youtube.com/@CBSNews",
+      "number_of_errors": 55,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Young Turks",
+      "source_url": "https://www.youtube.com/c/TheYoungTurks",
+      "number_of_errors": 15,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "John Hammond",
+      "source_url": "https://www.youtube.com/@_JohnHammond",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Two Cents",
+      "source_url": "https://www.youtube.com/c/TwoCentsPBS",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Linus Tech Tips",
+      "source_url": "https://www.youtube.com/@LinusTechTips",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Computerphile",
+      "source_url": "https://www.youtube.com/@Computerphile",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Doctor Mike",
+      "source_url": "https://www.youtube.com/@DoctorMike",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Youm 7",
+      "source_url": "https://www.youm7.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "قناة الحرة - Alhurra",
+      "source_url": "https://www.youtube.com/c/AlHurra",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Mayadeen Channel - قناة الميادين",
+      "source_url": "https://www.youtube.com/@almayadeentv",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Alfayda - الفايدة",
+      "source_url": "https://www.youtube.com/@alfayda-3463",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Documentary الشرق الوثائقية",
+      "source_url": "https://www.youtube.com/@AsharqDoc",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "العربية صحة",
+      "source_url": "https://www.youtube.com/@AlArabiyaSeha",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Secular Talk",
+      "source_url": "https://www.youtube.com/c/SecularTalk",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "David Pakman Show",
+      "source_url": "https://www.youtube.com/@thedavidpakmanshow",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Geopolitics & Empire",
+      "source_url": "https://www.youtube.com/@GeopoliticsEmpire",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_duration",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Graham Stephan",
+      "source_url": "https://www.youtube.com/c/GrahamStephan",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "The Rest Is Politics US",
+      "source_url": "https://www.youtube.com/@RestPoliticsUS",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "دنيا الغذاء",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q397iUZFWqqHFxbyekIQY0U8",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Euronews",
+      "source_url": "https://www.euronews.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_title",
+        "scrape_content",
+        "scrape_timestamp",
+        "scrape_images"
+      ]
+    }
+  ],
+  "2025-05-11": [
+    {
+      "source_name": "Albayan",
+      "source_url": "https://www.albayan.ae",
+      "number_of_errors": 9,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 10,
+      "error_messages": [
+        "scrape_title",
+        "scrape_images",
+        "scrape_author",
+        "scrape_keywords",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Aletihad",
+      "source_url": "https://www.aletihad.ae/",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Youm 7",
+      "source_url": "https://www.youm7.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Alghad",
+      "source_url": "https://alghad.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Daily Kos",
+      "source_url": "www.dailykos.com",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Alekhbariya",
+      "source_url": "https://www.alekhbariya.net",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    }
+  ],
+  "2025-05-12": [
+    {
+      "source_name": "JPost",
+      "source_url": "https://www.jpost.com",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 11,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "Aljazeera English",
+      "source_url": "https://www.aljazeera.com/",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_timestamp",
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 130,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "قناة الحرة - Alhurra",
+      "source_url": "https://www.youtube.com/c/AlHurra",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 44,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 178,
+      "error_messages": [
+        "scrape_media",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 89,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Mayadeen Channel - قناة الميادين",
+      "source_url": "https://www.youtube.com/@almayadeentv",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 9,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Alfayda - الفايدة",
+      "source_url": "https://www.youtube.com/@alfayda-3463",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Gulf Business",
+      "source_url": "https://gulfbusiness.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Alekhbariya",
+      "source_url": "https://www.alekhbariya.net",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "N/A",
+      "source_url": "N/A",
+      "number_of_errors": 29,
+      "error_messages": [
+        "scrape_url"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / State of the Union",
+      "source_url": "https://edition.cnn.com/audio/podcasts/state-of-the-union-with-jake-tapper",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    }
+  ],
+  "2025-05-13": [
+    {
+      "source_name": "Independent UK",
+      "source_url": "https://www.independent.co.uk/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_url"
+      ]
+    },
+    {
+      "source_name": "N/A",
+      "source_url": "N/A",
+      "number_of_errors": 83,
+      "error_messages": [
+        "scrape_url"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 14,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 6,
+      "error_messages": [
+        "scrape_transcript",
+        "scrape_duration"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 29,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 12,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "alrakoba",
+      "source_url": "https://www.alrakoba.net",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Euronews",
+      "source_url": "https://www.euronews.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 21,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp",
+        "scrape_author",
+        "scrape_images",
+        "scrape_keywords"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Independent Arabia",
+      "source_url": "https://www.independentarabia.com/",
+      "number_of_errors": 7,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp",
+        "scrape_author",
+        "scrape_content",
+        "scrape_keywords"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سوريا بودكاست",
+      "source_url": "https://www.youtube.com/playlist?list=PL9V-1Tbaf0n-Y1u-i-RpBWznQUl8G-m4V",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    }
+  ],
+  "2025-05-14": [
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 46,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 20,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 102,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 38,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Mayadeen Channel - قناة الميادين",
+      "source_url": "https://www.youtube.com/@almayadeentv",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 12,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Political Cartoons",
+      "source_url": "https://politicalcartoons.com",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Aleqtisadiah",
+      "source_url": "https://www.aleqt.com/",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Alekhbariya",
+      "source_url": "https://www.alekhbariya.net",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Sputnik Arabic",
+      "source_url": "https://sarabic.ae/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "دنيا الصحة",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q381bdVXQnGWEmgorHq67SWX",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Aljazeera English",
+      "source_url": "https://www.aljazeera.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_timestamp"
+      ]
+    }
+  ],
+  "2025-05-15": [
+    {
+      "source_name": "Asharq Al-Awsat",
+      "source_url": "https://aawsat.com/",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_content"
+      ]
+    },
+    {
+      "source_name": "N/A",
+      "source_url": "N/A",
+      "number_of_errors": 5147,
+      "error_messages": [
+        "scrape_url"
+      ]
+    },
+    {
+      "source_name": "Euronews",
+      "source_url": "https://www.euronews.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "SDA",
+      "source_url": "https://sdarabia.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Claytoonz",
+      "source_url": "https://claytoonz.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Independent UK",
+      "source_url": "https://www.independent.co.uk/",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_url",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "Alekhbariya",
+      "source_url": "https://www.alekhbariya.net",
+      "number_of_errors": 4,
+      "error_messages": [
+        "scrape_content",
+        "scrape_title",
+        "scrape_timestamp",
+        "scrape_keywords"
+      ]
+    },
+    {
+      "source_name": "Unknown",
+      "source_url": "N/A",
+      "number_of_errors": 34,
+      "error_messages": [
+        "scrape_title",
+        "scrape_author",
+        "scrape_keywords",
+        "scrape_timestamp",
+        "scrape_images",
+        "scrape_content",
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Aleqtisadiah",
+      "source_url": "https://www.aleqt.com/",
+      "number_of_errors": 14,
+      "error_messages": [
+        "scrape_title"
+      ]
+    },
+    {
+      "source_name": "AlArabiya العربية",
+      "source_url": "https://www.youtube.com/c/AlArabiya",
+      "number_of_errors": 69,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "سكاي نيوز عربية",
+      "source_url": "https://www.youtube.com/c/SkyNewsArabia",
+      "number_of_errors": 35,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "AlJazeera Arabic  قناة الجزيرة",
+      "source_url": "https://www.youtube.com/user/aljazeerachannel",
+      "number_of_errors": 102,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "فرانس 24 / FRANCE 24 Arabic",
+      "source_url": "https://www.youtube.com/c/FRANCE24Arabic",
+      "number_of_errors": 56,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Al Mayadeen Channel - قناة الميادين",
+      "source_url": "https://www.youtube.com/@almayadeentv",
+      "number_of_errors": 5,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "أخبــار الغــد",
+      "source_url": "https://www.youtube.com/@AghbarAlghad",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Asharq Business اقتصاد الشرق",
+      "source_url": "https://www.youtube.com/@AsharqBusiness",
+      "number_of_errors": 8,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / CNN Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/cnn-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "CNN Audio / Inside Politics",
+      "source_url": "https://edition.cnn.com/audio/podcasts/inside-politics",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Gulf Business",
+      "source_url": "https://gulfbusiness.com/",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_title",
+        "scrape_timestamp"
+      ]
+    },
+    {
+      "source_name": "نبض البلد - Nabd Al Balad",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q38Gc3tAEuWo2_gVYVW-1dp2",
+      "number_of_errors": 2,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "Roya Daily NEWS - الاخبار من رؤيا",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q3-D3wIAdCHnWLxVK0jrri4-",
+      "number_of_errors": 3,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    },
+    {
+      "source_name": "دنيا الغذاء",
+      "source_url": "https://www.youtube.com/playlist?list=PLl_ZgA3Q1Q397iUZFWqqHFxbyekIQY0U8",
+      "number_of_errors": 1,
+      "error_messages": [
+        "scrape_transcript"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+    "databases": {
+        "testing": "media_portal_test",
+        "production": "media_portal",
+        "backup": "media_portal_backup",
+        "ahmad_only": "media_portal_ahmad"
+    },
+    "collections": {
+        "news": {
+            "name": "news",
+            "schema": {
+                "files_ids": {
+                    "text": ""
+                },
+                "functions_id": "",
+                "timezone_id": "",
+                "status_id": "",
+                "criteria_id": "",
+                "subcriteria_ids": [],
+                "countries_ids": [],
+                "category_id": "",
+                "subcategory_id": "",
+                "confidential_id": "",
+                "keyword_ids": [],
+                "trend_ids": [],
+                "language_id": "",
+                "title": "",
+                "author": [],
+                "article_url": "",
+                "publish_date": "",
+                "images_urls": [],
+                "videos_urls": [],
+                "source_info": {
+                    "url": "",
+                    "name": "",
+                    "icon": ""
+                },
+                "created_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "updated_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "error_flag": ""
+            },
+            "extra_fields": {}
+        },
+        "caricature": {
+            "name": "caricature",
+            "schema": {
+                "files_ids": {
+                    "image": ""
+                },
+                "functions_id": "",
+                "timezone_id": "",
+                "status_id": "",
+                "criteria_id": "",
+                "subcriteria_id": "",
+                "countries_ids": [],
+                "category_id": "",
+                "subcategory_id": "",
+                "confidential_id": "",
+                "keyword_ids": [],
+                "trend_ids": [],
+                "language_id": "",
+                "title": "",
+                "author_ids": [],
+                "article_url": "",
+                "publish_date": "",
+                "images_urls": [],
+                "videos_urls": [],
+                "source_info": {
+                    "url": "",
+                    "name": "",
+                    "icon": ""
+                },
+                "created_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "updated_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "error_flag": ""
+            },
+            "extra_fields": {}
+        },
+        "media": {
+            "name": "media",
+            "schema": {
+                "functions_id": "",
+                "timezone_id": "",
+                "status_id": "",
+                "criteria_id": "",
+                "subcriteria_id": "",
+                "countries_ids": [],
+                "category_id": "",
+                "subcategory_id": "",
+                "confidential_id": "",
+                "keyword_ids": [],
+                "trend_ids": [],
+                "language_id": "",
+                "has_transcript": "",
+                "duration": 0,
+                "title": "",
+                "description": "",
+                "author": [],
+                "url": {
+                    "post": "",
+                    "download": ""
+                },
+                "thumbnail_images": [],
+                "publish_date": "",
+                "channel_id": "",
+                "created_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "updated_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "error_flag": ""
+            },
+            "extra_fields": {
+                "files_ids": {},
+                "media_nature": "",
+                "engagement": {
+                    "likes_count": 0,
+                    "comments_count": 0,
+                    "bookmarks_count": 0,
+                    "views_count": 0,
+                    "comments": []
+                }
+            }
+        },
+        "social_media": {
+            "name": "social_media",
+            "schema": {
+                "functions_id": "",
+                "status_id": "",
+                "criteria_id": "",
+                "subcriteria_id": "",
+                "countries_ids": [],
+                "confidential_id": "",
+                "keyword_ids": [],
+                "trend_ids": [],
+                "language_id": "",
+                "title": "",
+                "description": "",
+                "author": {
+                    "screen_name": "",
+                    "username": ""
+                },
+                "post_url": "",
+                "thumbnail_images": [],
+                "images_urls": [],
+                "videos_urls": [],
+                "publish_date": "",
+                "channel_id": "",
+                "created_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "updated_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "error_flag": ""
+            },
+            "extra_fields": {
+                "media_nature": "",
+                "engagement": {
+                    "likes_count": 0,
+                    "comments_count": 0,
+                    "bookmarks_count": 0,
+                    "views_count": 0,
+                    "comments": []
+                }
+            }
+        },
+        "author": {
+            "name": "author",
+            "schema": {
+                "value": "",
+                "description": ""
+            },
+            "extra_fields": {}
+        },
+        "comment": {
+            "name": "comment",
+            "schema": {
+                "text": "",
+                "likes_count": "",
+                "timestamp": "",
+                "username": ""
+            },
+            "extra_fields": {}
+        },
+        "channel": {
+            "name": "channel",
+            "schema": {
+                "criteria_ids": [],
+                "subcriteria_ids": [],
+                "category_ids": [],
+                "url": "",
+                "value": "",
+                "icon": "",
+                "platform_id": "",
+                "language_id": "",
+                "confidential_id": "",
+                "description": "",
+                "followers_count": 0,
+                "views_count": 0,
+                "is_verified": "bool",
+                "channel_type_id": "",
+                "active": "bool",
+                "order": 0
+            },
+            "extra_fields": {}
+        },
+        "channel_type": {
+            "name": "channel_type",
+            "schema": {
+                "value": ""
+            },
+            "extra_fields": {}
+        },
+        "platform": {
+            "name": "platform",
+            "schema": {
+                "value": "",
+                "icon": ""
+            },
+            "extra_fields": {}
+        },
+        "files": {
+            "name": "files",
+            "schema": {
+                "parent_id": "",
+                "name": "",
+                "size": 0,
+                "mimetype": "",
+                "document_type": "file",
+                "extension": "",
+                "path": ""
+            },
+            "extra_fields": {}
+        },
+        "folders": {
+            "name": "files",
+            "schema": {
+                "parent_id": "",
+                "name": "",
+                "total_files": 0,
+                "total_folders": 0,
+                "size": 0,
+                "document_type": "folder",
+                "path": ""
+            },
+            "extra_fields": {}
+        },
+        "news_functionalities": {
+            "name": "functionalities",
+            "schema": {},
+            "extra_fields": {
+                "content": "",
+                "summary": "",
+                "analysis": "",
+                "statistics": "",
+                "background": "",
+                "comparison": "",
+                "prediction": "",
+                "traceback": "",
+                "recommendation": "",
+                "cross_referencing": ""
+            }
+        },
+        "media_functionalities": {
+            "name": "functionalities",
+            "schema": {},
+            "extra_fields": {
+                "transcript": "",
+                "topic_segmentation": "",
+                "summary": "",
+                "background": "",
+                "statistics": "",
+                "sentiment_analysis": "",
+                "smart_tags": "",
+                "fact_checking": "",
+                "bias_analysis": "",
+                "recommendation": "",
+                "engagement_summary": "",
+                "engagement_analysis": "",
+                "trend_prediction": ""
+            }
+        },
+        "caricature_functionalities": {
+            "name": "functionalities",
+            "schema": {},
+            "extra_fields": {
+                "analysis": "",
+                "publisher_analysis": "",
+                "artist_analysis": "",
+                "bias_analysis": "",
+                "recommendation": ""
+            }
+        },
+        "social_media_functionalities": {
+            "name": "functionalities",
+            "schema": {},
+            "extra_fields": {
+                "image_analysis": "",
+                "background_analysis": "",
+                "engagement_summary": "",
+                "engagement_analysis": "",
+                "engagement_statistics": ""
+            }
+        },
+        "report_functionalities": {
+            "name": "functionalities",
+            "schema": {},
+            "extra_fields": {
+                "political": "",
+                "economic": "",
+                "military": "",
+                "technology": "",
+                "prediction": "",
+                "recommendation": ""
+            }
+        },
+        "function_names": {
+            "name": "function_names",
+            "schema": {
+                "criteria_id": "",
+                "subcriteria_ids": [],
+                "value": "",
+                "value_ar": "",
+                "description": "",
+                "description_ar": "",
+                "route": "",
+                "type": "",
+                "requires_transcript": "bool",
+                "order": 0
+            }
+        },
+        "chatbot_log": {
+            "name": "chatbot_log",
+            "schema": {
+                "news_id": "",
+                "system_message": "",
+                "human_message": "",
+                "ai_response": "",
+                "created_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "session_id": ""
+            },
+            "extra_fields": {}
+        },
+        "error_log": {
+            "name": "error_log",
+            "schema": {
+                "article_url": "",
+                "function": "",
+                "error_msg": "",
+                "time": ""
+            }
+        },
+        "users": {
+            "name": "users",
+            "schema": {
+                "name": {
+                    "first_name": "",
+                    "last_name": ""
+                },
+                "username": "",
+                "password": "",
+                "role": 0,
+                "confidential_id": "",
+                "device_info": [],
+                "created_at": "",
+                "updated_at": ""
+            },
+            "extra_fields": {
+                "last_login": ""
+            }
+        },
+        "notification": {
+            "name": "notifications",
+            "schema": {
+                "user_id": "",
+                "unread_count": 0,
+                "criteria_id": "",
+                "confidential_id": "",
+                "created_at": "",
+                "updated_at": ""
+            },
+            "extra_fields": {}
+        },
+        "category": {
+            "name": "category",
+            "schema": {
+                "value": "",
+                "value_ar": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "subcategory": {
+            "name": "subcategory",
+            "schema": {
+                "category_id": "",
+                "value": "",
+                "value_ar": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "confidential": {
+            "name": "confidential",
+            "schema": {
+                "value": "",
+                "value_ar": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "country": {
+            "name": "country",
+            "schema": {
+                "value": "",
+                "value_ar": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "criteria": {
+            "name": "criteria",
+            "schema": {
+                "value": "",
+                "value_ar": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "subcriteria": {
+            "name": "subcriteria",
+            "schema": {
+                "parent_id": "",
+                "value": "",
+                "value_ar": "",
+                "frequency": 0,
+                "is_hidden": "bool"
+            },
+            "extra_fields": {}
+        },
+        "keyword": {
+            "name": "keyword",
+            "schema": {
+                "value": "",
+                "created_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "updated_by": {
+                    "user_id": "",
+                    "time": ""
+                },
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "language": {
+            "name": "language",
+            "schema": {
+                "value": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "status": {
+            "name": "status",
+            "schema": {
+                "criteria_ids": [],
+                "value": ""
+            },
+            "extra_fields": {}
+        },
+        "timezone": {
+            "name": "timezone",
+            "schema": {
+                "value": "",
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "trend": {
+            "name": "trend",
+            "schema": {
+                "value": "",
+                "description": "",
+                "category_id": "",
+                "is_trending": "bool",
+                "related_keywords": [],
+                "user_id": "",
+                "time": [
+                    {
+                        "start_date": "",
+                        "end_date": ""
+                    }
+                ],
+                "frequency": 0
+            },
+            "extra_fields": {}
+        },
+        "report": {
+            "name": "report",
+            "schema": {
+                "title": "",
+                "type": "",
+                "language_id": "",
+                "functions_id": "",
+                "time": {
+                    "start_date": "",
+                    "end_date": "",
+                    "created_date": ""
+                }
+            },
+            "extra_fields": {}
+        },
+        "itc_reports": {
+            "name": "itc_reports",
+            "schema": {
+                "title": "",
+                "content": "",
+                "year": "",
+                "type": "",
+                "path": ""
+            },
+            "extra_fields": {}
+        }
+    }
+}
